@@ -18,7 +18,7 @@ NEXUS AI is an intelligent manufacturing analytics platform designed to identify
 - **ML Anomaly Detection:** Apply Isolation Forest to identify unusual operational patterns.
 
 
-##🧠 Machine Learning
+🧠 **Machine Learning**
 
 NEXUS AI integrates machine learning techniques to identify abnormal manufacturing patterns.
 
@@ -69,19 +69,6 @@ The manufacturing dataset contains the following columns:
 | demand_pressure | Demand pressure indicator |
 | disruption | Production disruption indicator |
 
----
-
-
-## 📁 Project Structure
-
-NEXUS-AI/
-│
-├── app.py
-├── nexus_sample_factory_data.csv
-├── nexus_alerts.db
-├── requirements.txt
-├── README.md
-└── .gitignore
 
 ## 🎯 Project Objectives
 
@@ -110,7 +97,11 @@ NEXUS-AI/
 **Project Name:** NEXUS AI  
 **Domain Name:**  Manufacturing  
 **Category:** Industrial AI & Predictive Analytics
+
+
 **WORKING SCREENSHOTS**
+
+
 <img width="1919" height="1199" alt="image" src="https://github.com/user-attachments/assets/d858c1ea-3022-408c-a951-a99e68440ada" />
 
 <img width="1916" height="1077" alt="image" src="https://github.com/user-attachments/assets/cde677a5-5d93-435a-b940-2b10bec3a354" />
